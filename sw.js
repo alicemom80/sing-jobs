@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'eng-jobs-v3';
+const CACHE = 'eng-jobs-v4';
 const CACHE_PREFIX = 'eng-jobs-';   // 같은 주소의 다른 앱 캐시는 건드리지 않는다
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -13,7 +13,7 @@ const FILES = [
  
   'images/cleaner.webp',
   'images/cook.webp', 'images/delivery.webp', 'images/detective.webp', 'images/doctor.webp',
-  'images/elephant.webp', 'images/factoryworker.webp', 'images/farmer.webp',
+  'images/elephant.webp', 'images/rabbit-sleepy.webp', 'images/factoryworker.webp', 'images/farmer.webp',
   'images/firefighter.webp',
   'images/girl.webp', 'images/goggles.webp', 'images/guard.webp',
   'images/hairdresser.webp', 'images/ice.webp',
